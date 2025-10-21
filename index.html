@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Chess Game</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="chess-container">
+        <div class="chess-board" id="board"></div>
+        <div class="game-info">
+            <div class="turn-indicator"></div>
+            <div class="captured-pieces">
+                <h3>Captured:</h3>
+        <div class="captured-container">
+            <div class="captured-white">
+                <div class="captured-header">Captured White</div>
+            </div>
+            <div class="captured-black">
+                <div class="captured-header">Captured Black</div>
+            </div>
+        </div>
+            </div>
+            <div class="move-history"></div>
+        </div>
+    </div>
+    <script type="module" src="js/game.js"></script>
+</body>
+</html>
